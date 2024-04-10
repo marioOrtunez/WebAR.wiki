@@ -1,4 +1,4 @@
-# Teoría
+# 📖 Teoría
 **AR.js Marker Training** es una característica proporcionada por la biblioteca **AR.js**, la cual es una biblioteca de JavaScript de código abierto para crear experiencias de realidad aumentada (RA) en la web. Esta función permite a los desarrolladores entrenar marcadores personalizados que pueden ser reconocidos por AR.js para interacciones de RA.
 
 Aquí tienes un resumen de cómo funciona el **Entrenamiento de Marcadores AR.js**:
@@ -17,6 +17,6 @@ El Entrenamiento de Marcadores AR.js permite a los desarrolladores crear experie
 <img src="https://github.com/marioOrtunez/WebAR/assets/162109593/f581dfc6-8fd9-4965-a8d4-2e59a9b574a8" alt="pattern-marker" width="25%" height="25%">
 </p>
 
-# Links
+# 🔗 Links
 - [Librería.](https://github.com/jeromeetienne/ar.js)
 - [Web.](https://jeromeetienne.github.io/AR.js/three.js/examples/marker-training/examples/generator.html)
