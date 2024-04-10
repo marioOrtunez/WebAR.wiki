@@ -1,21 +1,13 @@
-# AR.js Marker Training
+**AR.js Marker Training** es una característica proporcionada por la biblioteca **AR.js**, la cual es una biblioteca de JavaScript de código abierto para crear experiencias de realidad aumentada (RA) en la web. Esta función permite a los desarrolladores entrenar marcadores personalizados que pueden ser reconocidos por AR.js para interacciones de RA.
 
-AR.js Marker Training refers to the process of creating custom markers for use in Augmented Reality (AR) experiences developed using AR.js, a JavaScript library for building AR applications that run directly in the web browser.
+Aquí tienes un resumen de cómo funciona el **Entrenamiento de Marcadores AR.js**:
 
-Markers are visual patterns or images recognized by AR.js to anchor virtual content in the real world. By training markers, developers can create customized markers tailored to their specific needs, such as branding, unique identifiers, or enhancing user engagement.
+1. **Generación de Marcadores**: Los desarrolladores crean marcadores personalizados, que son básicamente patrones o imágenes únicas que actúan como disparadores para contenido de RA. Estos marcadores pueden ser generados utilizando varias herramientas, como la aplicación web AR.js Marker Training u otros programas de terceros.
 
-Here's a general overview of the process involved in training markers with AR.js:
+2. **Proceso de Entrenamiento**: Los marcadores personalizados son luego entrenados usando la herramienta **AR.js Marker Training**. Durante este proceso, los desarrolladores proporcionan imágenes o patrones que desean utilizar como marcadores, y la herramienta genera archivos de marcadores AR correspondientes.
 
-1. **Marker Design**: Choose or design an image or pattern that will serve as your marker. It's important to select images with good contrast and unique visual features to ensure accurate tracking.
+3. **Integración con AR.js**: Una vez que los marcadores personalizados están entrenados, los desarrolladores los integran en sus proyectos de AR.js. Pueden utilizar los marcadores entrenados para activar contenido o interacciones de RA específicas cuando sean detectados por la biblioteca AR.js.
 
-2. **Generate Marker File**: Once you have your marker design, you need to generate a marker file compatible with AR.js. This file typically contains encoded information about the marker's pattern and characteristics.
+4. **Experiencias de RA**: Con los marcadores entrenados integrados en el proyecto AR.js, los usuarios pueden apuntar sus dispositivos hacia los marcadores entrenados, y la biblioteca AR.js los reconocerá, superponiendo contenido digital o elementos interactivos sobre la vista del mundo real capturada por la cámara del dispositivo.
 
-3. **Training the Marker**: Using AR.js tools or utilities, you'll train the marker by associating virtual content or actions with it. This step involves programming interactions, animations, or 3D models to be triggered when the marker is detected in the AR environment.
-
-4. **Testing and Refinement**: After training the marker, it's essential to test it in various real-world conditions to ensure reliable tracking and performance. Refinement may be necessary to optimize marker detection and user experience.
-
-5. **Integration**: Once the marker is trained and refined, integrate it into your AR.js project along with any other necessary components or assets.
-
-6. **Deployment**: Deploy your AR.js application, making it accessible to users through web browsers on compatible devices. Ensure that users have access to the marker for a seamless AR experience.
-
-AR.js Marker Training requires a combination of design skills, programming knowledge (typically JavaScript), and familiarity with AR.js library documentation and tools. It offers developers the flexibility to create customized AR experiences tailored to specific use cases or branding requirements.
+El Entrenamiento de Marcadores AR.js permite a los desarrolladores crear experiencias de RA únicas y personalizadas definiendo sus propios marcadores, lo que permite una amplia gama de aplicaciones en campos como la educación, el entretenimiento, el marketing y más. Permite a los desarrolladores personalizar el contenido de RA para adaptarlo a sus necesidades y marca específicas, mejorando el compromiso y la inmersión del usuario en las experiencias de RA.
