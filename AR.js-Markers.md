@@ -13,4 +13,10 @@ Aquí tienes un resumen de cómo funciona el **Entrenamiento de Marcadores AR.js
 
 El Entrenamiento de Marcadores AR.js permite a los desarrolladores crear experiencias de RA únicas y personalizadas definiendo sus propios marcadores, lo que permite una amplia gama de aplicaciones en campos como la educación, el entretenimiento, el marketing y más. Permite a los desarrolladores personalizar el contenido de RA para adaptarlo a sus necesidades y marca específicas, mejorando el compromiso y la inmersión del usuario en las experiencias de RA.
 
-![pattern-marker](https://github.com/marioOrtunez/WebAR/assets/162109593/f581dfc6-8fd9-4965-a8d4-2e59a9b574a8)
+<p align="center">
+<img src="https://github.com/marioOrtunez/WebAR/assets/162109593/f581dfc6-8fd9-4965-a8d4-2e59a9b574a8" alt="pattern-marker" style="width:25%;height:25%;">
+</p>
+
+# Links
+- [Librería.](https://github.com/jeromeetienne/ar.js)
+- [Web.](https://jeromeetienne.github.io/AR.js/three.js/examples/marker-training/examples/generator.html)
